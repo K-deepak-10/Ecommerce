@@ -1,0 +1,5 @@
+-r requirements.txt
+# only needed for `python manage.py test` and tests/run_mock_server.py
+mongomock==4.3.0
+# only needed for tests/e2e_browser.py
+playwright==1.49.0
